@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Gerenciador de Arquivos (winfile)
+GenericName=Gerenciador de arquivos
+Comment=Gerenciador de arquivos clássico, com árvore e lista
+Exec=winfile-qt
+Icon=winfile-qt
+Terminal=false
+Categories=Qt;System;FileTools;FileManager;
+Keywords=winfile;arquivos;pastas;clássico;
+StartupWMClass=winfile-qt

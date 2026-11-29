@@ -1,0 +1,28 @@
+<RCC>
+  <qresource prefix="/">
+    <file>bmp/wbbitmap.bmp</file>
+    <file>bmp/toolbar.bmp</file>
+    <file>bmp/xtratool.bmp</file>
+    <file>ico/winfile16.png</file>
+    <file>ico/winfile32.png</file>
+    <file>ico/winfile48.png</file>
+    <file>ico/winfile256.png</file>
+    <file>ico/wfdir.png</file>
+    <file>ico/wftree.png</file>
+    <file>ico/wftrdir.png</file>
+    <file>cur/scopy.png</file>
+    <file>cur/mcopy.png</file>
+    <file>cur/smove.png</file>
+    <file>cur/mmove.png</file>
+    <file>cur/slink.png</file>
+    <file>cur/mlink.png</file>
+    <file>cur/shard.png</file>
+    <file>cur/mhard.png</file>
+    <file>cur/split.png</file>
+    <file>fonts/winsans.ttf</file>
+    <file>fonts/winsansbd.ttf</file>
+    <file>fonts/tahoma.ttf</file>
+    <file>fonts/tahomabd.ttf</file>
+    <file>dlg/winfile_pt-BR.dlg</file>
+  </qresource>
+</RCC>
