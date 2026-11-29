@@ -11,7 +11,7 @@
 
 ## English
 
-winfile-qt is a port of **winfile**, the open-source (MIT) classic File Manager, to Linux. It
+winfile-qt is a port of **[winfile](https://github.com/microsoft/winfile)**, the open-source (MIT) classic File Manager, to Linux. It
 keeps the look of the early-90s file managers as faithfully as possible: MDI windows with a
 directory tree and a file list, drive bar, toolbar, the original bitmaps and cursors, and dialogs
 with the same measurements as the original. When you want, it can also look modern.
@@ -74,7 +74,7 @@ If winfile-qt helped you, consider buying me a coffee:
 ### Author and license
 
 Made by **Alexandre Ferreira** — <https://github.com/alexandreafz>.
-Released under the [MIT License](LICENSE). Based on winfile (MIT, see
+Released under the [MIT License](LICENSE). Based on [winfile](https://github.com/microsoft/winfile) (MIT, see
 [LICENSE-winfile-original.txt](LICENSE-winfile-original.txt)); fonts from the Wine project
 (LGPL 2.1+, see [res/fonts/COPYRIGHT-wine-fonts.txt](res/fonts/COPYRIGHT-wine-fonts.txt)).
 
@@ -85,7 +85,7 @@ All product names mentioned belong to their owners.*
 
 ## Português
 
-O winfile-qt é um porte para Linux do **winfile**, o Gerenciador de Arquivos clássico de código
+O winfile-qt é um porte para Linux do **[winfile](https://github.com/microsoft/winfile)**, o Gerenciador de Arquivos clássico de código
 aberto (licença MIT). Ele mantém o visual dos gerenciadores de arquivos do começo dos anos 90 o
 mais fiel possível: janelas com árvore de pastas e lista de arquivos, barra de unidades, barra de
 ferramentas, os bitmaps e cursores originais e os diálogos com as mesmas medidas do original.
@@ -152,7 +152,7 @@ Se o winfile-qt te ajudou, considere me pagar um café:
 ### Autor e licença
 
 Feito por **Alexandre Ferreira** — <https://github.com/alexandreafz>.
-Distribuído sob a [licença MIT](LICENSE). Baseado no winfile (MIT, ver
+Distribuído sob a [licença MIT](LICENSE). Baseado no [winfile](https://github.com/microsoft/winfile) (MIT, ver
 [LICENSE-winfile-original.txt](LICENSE-winfile-original.txt)); fontes do projeto Wine
 (LGPL 2.1+, ver [res/fonts/COPYRIGHT-wine-fonts.txt](res/fonts/COPYRIGHT-wine-fonts.txt)).
 
