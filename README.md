@@ -40,7 +40,19 @@ The interface is in **Brazilian Portuguese**.
   (`gio mount`), "Copy location" in the right-click menu, open a terminal in the current folder.
 - Drives are the mount points: `~` (home), `/`, USB sticks, network shares and CDs.
 
-### Installing
+### 📥 Download the package (no building needed)
+
+1. Open the [**latest release**][release] and download `winfile-qt_….deb` under *Assets*.
+2. Install it with a double click in your package installer, or in the terminal:
+   ```sh
+   sudo apt install ./winfile-qt_*.deb
+   ```
+3. Open **Gerenciador de Arquivos (winfile)** from the applications menu, or run `winfile-qt`.
+
+Requires Debian 13 (trixie) or newer, or Ubuntu/Kubuntu 25.04 or newer. It works on any desktop;
+on KDE Plasma it also follows the Plasma fonts, colors and icons. Other distributions: see below.
+
+### Building from source
 
 **Debian / Ubuntu** — build a `.deb`:
 
@@ -115,7 +127,20 @@ A interface é em **português do Brasil**.
   rede (`gio mount`), "Copiar localização" no botão direito, abrir terminal na pasta atual.
 - As unidades são os pontos de montagem: `~` (pasta pessoal), `/`, pendrives, rede e CD.
 
-### Instalação
+### 📥 Baixar o pacote (sem compilar)
+
+1. Abra a [**última versão**][release] e baixe o `winfile-qt_….deb` em *Assets*.
+2. Instale com dois cliques no instalador de pacotes, ou no terminal:
+   ```sh
+   sudo apt install ./winfile-qt_*.deb
+   ```
+3. Abra o **Gerenciador de Arquivos (winfile)** no menu de aplicativos, ou rode `winfile-qt`.
+
+Requer Debian 13 (trixie) ou mais novo, ou Ubuntu/Kubuntu 25.04 ou mais novo. Funciona em
+qualquer ambiente gráfico; no KDE Plasma também acompanha as fontes, cores e ícones do Plasma.
+Outras distribuições: veja abaixo.
+
+### Compilar a partir do código
 
 **Debian / Ubuntu** — gere o `.deb`:
 
@@ -158,3 +183,5 @@ Distribuído sob a [licença MIT](LICENSE). Baseado no [winfile](https://github.
 
 *O winfile-qt é um projeto independente, sem vínculo com nenhuma empresa nem endosso dela.
 Os nomes de produtos citados pertencem aos seus donos.*
+
+[release]: https://github.com/alexandreafz/winfile-qt/releases/latest
