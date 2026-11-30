@@ -7,6 +7,9 @@
 
 [English](#english) · [Português](#português)
 
+> ⚠️ **Tested only on Debian 13.8 (KDE Plasma 6)** — not tested yet on other distributions or versions.  
+> **Testado só no Debian 13.8 (KDE Plasma 6)** — ainda não testado em outras distribuições ou versões.
+
 ![winfile-qt](docs/classico.png)
 
 ---
