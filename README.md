@@ -91,7 +91,7 @@ If winfile-qt helped you, consider buying me a coffee:
 
 ### Author and license
 
-Made by **Alexandre Ferreira** — <https://github.com/alexandreafz>.
+Made by **Alexandre Ferreira** — <https://github.com/alexandreafz/alexandreafz>.
 Released under the [MIT License](LICENSE). Based on [winfile](https://github.com/microsoft/winfile) (MIT, see
 [LICENSE-winfile-original.txt](LICENSE-winfile-original.txt)); fonts from the Wine project
 (LGPL 2.1+, see [res/fonts/COPYRIGHT-wine-fonts.txt](res/fonts/COPYRIGHT-wine-fonts.txt)).
@@ -186,7 +186,7 @@ Se o winfile-qt te ajudou, considere me pagar um café:
 
 ### Autor e licença
 
-Feito por **Alexandre Ferreira** — <https://github.com/alexandreafz>.
+Feito por **Alexandre Ferreira** — <https://github.com/alexandreafz/alexandreafz>.
 Distribuído sob a [licença MIT](LICENSE). Baseado no [winfile](https://github.com/microsoft/winfile) (MIT, ver
 [LICENSE-winfile-original.txt](LICENSE-winfile-original.txt)); fontes do projeto Wine
 (LGPL 2.1+, ver [res/fonts/COPYRIGHT-wine-fonts.txt](res/fonts/COPYRIGHT-wine-fonts.txt)).
