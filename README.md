@@ -7,9 +7,6 @@
 
 [English](#english) · [Português](#português)
 
-> ⚠️ **Tested only on Debian 13.8 (KDE Plasma 6)** — not tested yet on other distributions or versions.  
-> **Testado só no Debian 13.8 (KDE Plasma 6)** — ainda não testado em outras distribuições ou versões.
-
 ![winfile-qt](docs/classico.png)
 
 ---
@@ -56,6 +53,10 @@ The interface is in **Brazilian Portuguese**.
 
 Requires Debian 13 (trixie) or newer, or Ubuntu/Kubuntu 25.04 or newer. It works on any desktop;
 on KDE Plasma it also follows the Plasma fonts, colors and icons. Other distributions: see below.
+
+> [!NOTE]
+> winfile-qt has **only been tested on Debian 13.8** (KDE Plasma 6). It should work on other
+> distributions and versions, but they have not been tested.
 
 ### Building from source
 
@@ -144,6 +145,10 @@ A interface é em **português do Brasil**.
 Requer Debian 13 (trixie) ou mais novo, ou Ubuntu/Kubuntu 25.04 ou mais novo. Funciona em
 qualquer ambiente gráfico; no KDE Plasma também acompanha as fontes, cores e ícones do Plasma.
 Outras distribuições: veja abaixo.
+
+> [!NOTE]
+> O winfile-qt **só foi testado no Debian 13.8** (KDE Plasma 6). Em outras distribuições e versões deve
+> funcionar, mas não foi testado.
 
 ### Compilar a partir do código
 
