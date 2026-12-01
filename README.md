@@ -1,4 +1,4 @@
-# winfile-qt
+# Winfile-Qt
 
 **A classic two-pane file manager for Linux, written in C++/Qt6.**
 **Um gerenciador de arquivos clássico, com árvore e lista, para Linux, feito em C++/Qt6.**
